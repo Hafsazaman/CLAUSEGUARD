@@ -11,11 +11,6 @@ This repository holds the **frontend** — a single, self-contained `index.html`
 Once deployed on GitHub Pages (see below), the app is available at
 `https://<your-username>.github.io/<repo-name>/`.
 
-Sign in with the seeded demo account, or create a new one:
-
-- **Email:** `hafsa.zaman@umt.edu.pk`
-- **Password:** `clauseguard`
-
 ## Features
 
 - **Sign in / create account.** Existing accounts sign in with the correct password; a new email creates an account. Registering an email that already exists does not create a duplicate — it signs that account in instead.
@@ -38,22 +33,12 @@ python3 -m http.server 8000    # then open http://localhost:8000
 npx serve .
 ```
 
-## Deploy on GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. Open **Settings > Pages**.
-3. Under **Build and deployment**, set **Source** to `Deploy from a branch`.
-4. Select the `main` branch and the `/ (root)` folder, then **Save**.
-5. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Tech
 
 HTML, CSS and vanilla JavaScript. pdf.js (loaded from CDN) extracts text from PDFs for the legal-document check. Accounts and analyses are held in memory as a frontend stand-in for the backend; connect the screens to the ClauseGuard API to make them live.
 
-## Team
 
-ClauseGuard — Final Year Project, University of Management and Technology, School of Systems and Technology, Spring 2026.
-Hafsa Zaman, Anas Ali, Feroz Mahmood, Faris Nadeem.
 
 ## License
 
